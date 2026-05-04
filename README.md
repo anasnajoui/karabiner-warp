@@ -43,14 +43,14 @@ Pick the file matching your keyboard layout and copy it to Karabiner's complex m
 **QWERTY (US/UK/most layouts):**
 ```bash
 mkdir -p ~/.config/karabiner/assets/complex_modifications
-curl -fsSL https://raw.githubusercontent.com/<your-username>/karabiner-warp/main/warp-opencode-qwerty.json \
+curl -fsSL https://raw.githubusercontent.com/anasnajoui/karabiner-warp/main/warp-opencode-qwerty.json \
   -o ~/.config/karabiner/assets/complex_modifications/warp-opencode.json
 ```
 
 **AZERTY (French):**
 ```bash
 mkdir -p ~/.config/karabiner/assets/complex_modifications
-curl -fsSL https://raw.githubusercontent.com/<your-username>/karabiner-warp/main/warp-opencode-azerty.json \
+curl -fsSL https://raw.githubusercontent.com/anasnajoui/karabiner-warp/main/warp-opencode-azerty.json \
   -o ~/.config/karabiner/assets/complex_modifications/warp-opencode.json
 ```
 
