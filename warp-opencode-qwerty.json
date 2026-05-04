@@ -1,0 +1,41 @@
+{
+  "title": "Warp: macOS-style line/word nav for opencode (QWERTY)",
+  "rules": [
+    {
+      "description": "Warp: Cmd+Backspace -> Ctrl+U (delete to line start)",
+      "manipulators": [{
+        "type": "basic",
+        "from": { "key_code": "delete_or_backspace", "modifiers": { "mandatory": ["left_command"] } },
+        "to": [{ "key_code": "u", "modifiers": ["left_control"] }],
+        "conditions": [{ "type": "frontmost_application_if", "bundle_identifiers": ["^dev\\.warp\\.Warp"] }]
+      }]
+    },
+    {
+      "description": "Warp: Opt+Backspace -> Ctrl+W (delete word backward)",
+      "manipulators": [{
+        "type": "basic",
+        "from": { "key_code": "delete_or_backspace", "modifiers": { "mandatory": ["left_option"] } },
+        "to": [{ "key_code": "w", "modifiers": ["left_control"] }],
+        "conditions": [{ "type": "frontmost_application_if", "bundle_identifiers": ["^dev\\.warp\\.Warp"] }]
+      }]
+    },
+    {
+      "description": "Warp: Cmd+Left -> Ctrl+A (line start)",
+      "manipulators": [{
+        "type": "basic",
+        "from": { "key_code": "left_arrow", "modifiers": { "mandatory": ["left_command"] } },
+        "to": [{ "key_code": "a", "modifiers": ["left_control"] }],
+        "conditions": [{ "type": "frontmost_application_if", "bundle_identifiers": ["^dev\\.warp\\.Warp"] }]
+      }]
+    },
+    {
+      "description": "Warp: Cmd+Right -> Ctrl+E (line end)",
+      "manipulators": [{
+        "type": "basic",
+        "from": { "key_code": "right_arrow", "modifiers": { "mandatory": ["left_command"] } },
+        "to": [{ "key_code": "e", "modifiers": ["left_control"] }],
+        "conditions": [{ "type": "frontmost_application_if", "bundle_identifiers": ["^dev\\.warp\\.Warp"] }]
+      }]
+    }
+  ]
+}
